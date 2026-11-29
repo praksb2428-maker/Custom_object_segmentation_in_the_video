@@ -205,6 +205,7 @@ VS Code의 ▶ 버튼은 `main.py`를 열고 사용합니다. F5의 기본 실�
 - [프로젝트 기획안](User-Selected%20Object%20Segmentation%20and%20Tracking%20System%20for%20Videos.md)
 - [중간보고서 — 11월 19일 시점 기록](mid-report-20261115-updated.md)
 - [최종 실험 결과 — 11월 20일](reports/final-results-20261120.md)
+- [최종 리포트 — 제출 양식](final-report-20261130-updated.md)
 
 ## 코드 검사
 
